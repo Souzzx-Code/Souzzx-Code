@@ -1,13 +1,5 @@
 # 👩🏻‍💻 Luiz Gustavo
 
-
-<p align="center">
-    <img src="" />
-</p>
-</h3>
-
-
-#
 **`Estudante de Análise e Desenvolvimento de Sistemas`**
 
 Me chamo Luiz Gustavo do Nascimento Sousa e moro em Campinas-SP. Estou cursando Análise e Desenvolvimento de Sistemas na Fatec, com previsão de conclusão em 07/2028. Sou curioso e dedicado, apaixonado por tecnologia, gosto de estar por dentro do que é atual e participo de palestras da área, como as do Laboratório Hacker de Campinas. Atualmente busco uma oportunidade de estágio em TI, com interesse em back-end/desenvolvimento de sistemas ou em suporte tecnico em ti.
